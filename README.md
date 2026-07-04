@@ -8,3 +8,5 @@
 3. Preparar archivos para guardar: `git add .`
 4. Confirmar los cambios (crear una versión): `git commit -m "Mensaje descriptivo"`
 5. Ver el historial: `git log`
+
+* ¡He aprendido a usar git add y git commit!
